@@ -1,0 +1,11 @@
+Replace this with your vendor flashing workflow, for example:
+
+Nordic Zephyr:
+  west build -b nrf52840dk_nrf52840
+  west flash
+
+Nordic nRF5 SDK:
+  nrfjprog --program app.hex --sectorerase --reset
+
+ESP-IDF:
+  idf.py build flash monitor
